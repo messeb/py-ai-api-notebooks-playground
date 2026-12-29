@@ -297,6 +297,7 @@ provider = "mistral"
 kind = "text"
 use_for = "High-volume simple tasks, open weights, public preview"
 input = 0.105
+cached = 0.0125
 output = 0.3
 
 [[model]]

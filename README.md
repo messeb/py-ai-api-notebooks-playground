@@ -2,6 +2,48 @@
 
 [![CI](https://github.com/messeb/py-ai-api-notebooks-playground/actions/workflows/ci.yml/badge.svg)](https://github.com/messeb/py-ai-api-notebooks-playground/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
+[![LinkedIn: messingfeld](https://img.shields.io/badge/LinkedIn-messingfeld-0A66C2?logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDEgMSAwLTQuMTI1IDIuMDYyIDIuMDYyIDAgMCAxIDAgNC4xMjV6TTcuMTE5IDIwLjQ1MkgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg==)](https://www.linkedin.com/in/messingfeld/)
+
+[![Anthropic: claude-opus-5-6](https://img.shields.io/badge/Anthropic-claude--opus--5--6-D97757)](https://platform.claude.com/docs/en/about-claude/models/overview)
+[![Anthropic: claude-haiku-5-5](https://img.shields.io/badge/Anthropic-claude--haiku--5--5-D97757)](https://platform.claude.com/docs/en/about-claude/models/overview)
+
+[![OpenAI: gpt-6.2-sol](https://img.shields.io/badge/OpenAI-gpt--6.2--sol-412991)](https://developers.openai.com/api/docs/models)
+[![OpenAI: gpt-6.1-terra](https://img.shields.io/badge/OpenAI-gpt--6.1--terra-412991)](https://developers.openai.com/api/docs/models)
+[![OpenAI: gpt-6-luna](https://img.shields.io/badge/OpenAI-gpt--6--luna-412991)](https://developers.openai.com/api/docs/models)
+[![OpenAI: gpt-image-2.6-sunburst](https://img.shields.io/badge/OpenAI-gpt--image--2.6--sunburst-412991)](https://developers.openai.com/api/docs/models)
+[![OpenAI: gpt-image-2.6-flare](https://img.shields.io/badge/OpenAI-gpt--image--2.6--flare-412991)](https://developers.openai.com/api/docs/models)
+[![OpenAI: gpt-live-1.2](https://img.shields.io/badge/OpenAI-gpt--live--1.2-412991)](https://developers.openai.com/api/docs/models)
+[![OpenAI: gpt-realtime-2.1-mini](https://img.shields.io/badge/OpenAI-gpt--realtime--2.1--mini-412991)](https://developers.openai.com/api/docs/models)
+[![OpenAI: gpt-transcribe](https://img.shields.io/badge/OpenAI-gpt--transcribe-412991)](https://developers.openai.com/api/docs/models)
+[![OpenAI: text-embedding-3-small](https://img.shields.io/badge/OpenAI-text--embedding--3--small-412991)](https://developers.openai.com/api/docs/models)
+[![OpenAI: omni-moderation-latest](https://img.shields.io/badge/OpenAI-omni--moderation--latest-412991)](https://developers.openai.com/api/docs/models)
+
+[![Google: gemini-4-hydrogen](https://img.shields.io/badge/Google-gemini--4--hydrogen-4285F4)](https://ai.google.dev/gemini-api/docs/models)
+[![Google: gemini-3.5-flash-lite](https://img.shields.io/badge/Google-gemini--3.5--flash--lite-4285F4)](https://ai.google.dev/gemini-api/docs/models)
+[![Google: gemini-decision-2](https://img.shields.io/badge/Google-gemini--decision--2-4285F4)](https://ai.google.dev/gemini-api/docs/models)
+[![Google: gemini-nano-banana-3](https://img.shields.io/badge/Google-gemini--nano--banana--3-4285F4)](https://ai.google.dev/gemini-api/docs/models)
+[![Google: gemini-omni-1.2-flash](https://img.shields.io/badge/Google-gemini--omni--1.2--flash-4285F4)](https://ai.google.dev/gemini-api/docs/models)
+[![Google: lyria-4](https://img.shields.io/badge/Google-lyria--4-4285F4)](https://ai.google.dev/gemini-api/docs/models)
+[![Google: gemini-4-live](https://img.shields.io/badge/Google-gemini--4--live-4285F4)](https://ai.google.dev/gemini-api/docs/models)
+[![Google: gemini-transcribe-1](https://img.shields.io/badge/Google-gemini--transcribe--1-4285F4)](https://ai.google.dev/gemini-api/docs/models)
+[![Google: gemini-3.8-flash-tts](https://img.shields.io/badge/Google-gemini--3.8--flash--tts-4285F4)](https://ai.google.dev/gemini-api/docs/models)
+[![Google: gemini-embedding-2](https://img.shields.io/badge/Google-gemini--embedding--2-4285F4)](https://ai.google.dev/gemini-api/docs/models)
+
+[![Mistral: mistral-large-latest](https://img.shields.io/badge/Mistral-mistral--large--latest-FA520F)](https://docs.mistral.ai/models)
+[![Mistral: mistral-5-flash](https://img.shields.io/badge/Mistral-mistral--5--flash-FA520F)](https://docs.mistral.ai/models)
+[![Mistral: mistral-5-nano](https://img.shields.io/badge/Mistral-mistral--5--nano-FA520F)](https://docs.mistral.ai/models)
+[![Mistral: mistral-ocr-latest](https://img.shields.io/badge/Mistral-mistral--ocr--latest-FA520F)](https://docs.mistral.ai/models)
+[![Mistral: voxtral-mini-latest](https://img.shields.io/badge/Mistral-voxtral--mini--latest-FA520F)](https://docs.mistral.ai/models)
+[![Mistral: voxtral-mini-transcribe-realtime-3](https://img.shields.io/badge/Mistral-voxtral--mini--transcribe--realtime--3-FA520F)](https://docs.mistral.ai/models)
+[![Mistral: voxtral-mini-tts-3](https://img.shields.io/badge/Mistral-voxtral--mini--tts--3-FA520F)](https://docs.mistral.ai/models)
+[![Mistral: mistral-embed](https://img.shields.io/badge/Mistral-mistral--embed-FA520F)](https://docs.mistral.ai/models)
+[![Mistral: mistral-moderation-2603](https://img.shields.io/badge/Mistral-mistral--moderation--2603-FA520F)](https://docs.mistral.ai/models)
+
+[![xAI: grok-4.7](https://img.shields.io/badge/xAI-grok--4.7-000000)](https://docs.x.ai/developers/models)
+[![xAI: grok-imagine-image-2.0](https://img.shields.io/badge/xAI-grok--imagine--image--2.0-000000)](https://docs.x.ai/developers/models)
+[![xAI: grok-imagine-video-1.5](https://img.shields.io/badge/xAI-grok--imagine--video--1.5-000000)](https://docs.x.ai/developers/models)
+
+[![TypeSafe: jev-latest](https://img.shields.io/badge/TypeSafe-jev--latest-0F766E)](https://docs.typesafe.ai/models)
 
 Runnable Python notebooks for the cloud models of **Anthropic, OpenAI, Google, Mistral and xAI**: which model to use for
 what, how to call it with the provider's own Python library, and what it costs. Jev by TypeSafe is included for
