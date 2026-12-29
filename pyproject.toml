@@ -11,7 +11,7 @@ dependencies = [
     "anthropic>=2.25",
     "google-genai>=3.12",
     "mistralai[realtime]>=3.14",
-    "openai[realtime]>=3.76",
+    "openai[realtime]>=3.76.1",
     "typesafe-sdk>=0.7.6",
     "xai-sdk>=1.21",
     "ipykernel>=7.4",
@@ -42,7 +42,7 @@ dev = [
 ]
 
 [build-system]
-requires = ["uv_build>=0.9,<0.12"]
+requires = ["uv_build>=0.14.0,<0.15"]
 build-backend = "uv_build"
 
 [tool.uv.build-backend]
