@@ -1,0 +1,383 @@
+# Model catalog: the single place for model IDs and prices.
+#
+# Checked 2026-12-29 against the providers' pricing and model pages (links in docs/models.md).
+# Prices are USD per 1M tokens at standard, global, short-context rates. Promotional prices are not
+# used: where a promotion ends on 2026-12-31, the entry holds the price from 2027-01-01.
+# tests/test_notebooks.py fails when a notebook uses a model that is not listed here.
+
+[[model]]
+id = "claude-fable-5-2"
+provider = "anthropic"
+kind = "text"
+use_for = "Hardest reasoning and long-horizon agents"
+input = 8.0
+cached = 0.2
+output = 40.0
+
+[[model]]
+id = "claude-opus-5-6"
+provider = "anthropic"
+kind = "text"
+use_for = "Default Claude: coding, agents, complex documents"
+input = 4.0
+cached = 0.2
+output = 20.0
+
+[[model]]
+id = "claude-sonnet-5-6"
+provider = "anthropic"
+kind = "text"
+use_for = "Balanced production workhorse"
+input = 2.0
+cached = 0.1
+output = 10.0
+
+[[model]]
+id = "claude-haiku-5-5"
+provider = "anthropic"
+kind = "text"
+use_for = "High-volume extraction, routing, sub-agents"
+input = 0.1
+cached = 0.01
+output = 0.5
+price_note = "5x these rates when the prompt exceeds 100K tokens"
+
+[[model]]
+id = "gpt-6.3-astra"
+provider = "openai"
+kind = "text"
+use_for = "Hardest reasoning and professional work"
+input = 8.0
+cached = 0.4
+output = 40.0
+price_note = "Higher rates above 272K input tokens"
+
+[[model]]
+id = "gpt-6.2-sol"
+provider = "openai"
+kind = "text"
+use_for = "Default GPT: coding, agents, tool use"
+input = 2.0
+cached = 0.1
+output = 10.0
+price_note = "Higher rates above 272K input tokens"
+
+[[model]]
+id = "gpt-6.1-terra"
+provider = "openai"
+kind = "text"
+use_for = "Mid-price general tasks"
+input = 1.0
+cached = 0.05
+output = 5.0
+price_note = "Higher rates above 272K input tokens"
+
+[[model]]
+id = "gpt-6-luna"
+provider = "openai"
+kind = "text"
+use_for = "High-volume simple tasks; also powers the Decisions API"
+input = 0.1
+cached = 0.01
+output = 0.5
+price_note = "Decisions API: output is free"
+
+[[model]]
+id = "gpt-image-2.6-sunburst"
+provider = "openai"
+kind = "image"
+use_for = "Image generation and editing with fine detail"
+price_note = "$30 per 1M image output tokens; cost grows with size and quality"
+
+[[model]]
+id = "gpt-image-2.6-flare"
+provider = "openai"
+kind = "image"
+use_for = "Fast image iterations"
+price_note = "$30 per 1M image output tokens; cost grows with size and quality"
+
+[[model]]
+id = "gpt-live-1.2"
+provider = "openai"
+kind = "voice"
+use_for = "Full-duplex voice agents with delegated reasoning"
+price_note = "$0.05 per active minute"
+
+[[model]]
+id = "gpt-realtime-2.1"
+provider = "openai"
+kind = "voice"
+use_for = "Turn-based speech-to-speech with direct tool calls"
+price_note = "Audio $32 in / $64 out per 1M tokens"
+
+[[model]]
+id = "gpt-realtime-2.1-mini"
+provider = "openai"
+kind = "voice"
+use_for = "Cheaper speech-to-speech; successor for the TTS models"
+price_note = "Audio $10 in / $20 out per 1M tokens"
+
+[[model]]
+id = "gpt-transcribe"
+provider = "openai"
+kind = "speech-to-text"
+use_for = "File transcription"
+price_note = "$0.0045 per minute"
+
+[[model]]
+id = "gpt-live-transcribe"
+provider = "openai"
+kind = "speech-to-text"
+use_for = "Live transcription"
+price_note = "$0.017 per minute"
+
+[[model]]
+id = "gpt-4o-mini-tts"
+provider = "openai"
+kind = "text-to-speech"
+use_for = "Legacy TTS endpoint, do not start new work on it"
+price_note = "$12 per 1M audio output tokens"
+retires = "2027-01-06"
+
+[[model]]
+id = "text-embedding-3-small"
+provider = "openai"
+kind = "embedding"
+use_for = "Cheap semantic search"
+input = 0.02
+
+[[model]]
+id = "text-embedding-3-large"
+provider = "openai"
+kind = "embedding"
+use_for = "Higher-quality semantic search"
+input = 0.13
+
+[[model]]
+id = "omni-moderation-latest"
+provider = "openai"
+kind = "moderation"
+use_for = "Harm categories for text and images"
+input = 0.0
+price_note = "Free"
+
+[[model]]
+id = "gemini-4-carbon"
+provider = "google"
+kind = "text"
+use_for = "Hardest reasoning"
+input = 4.0
+output = 20.0
+
+[[model]]
+id = "gemini-4-neon"
+provider = "google"
+kind = "text"
+use_for = "Long agentic runs and long output"
+input = 3.0
+output = 15.0
+
+[[model]]
+id = "gemini-4-hydrogen"
+provider = "google"
+kind = "text"
+use_for = "Default Gemini: agents and multimodal work, default in the SDK docs"
+input = 1.5
+cached = 0.075
+output = 7.5
+
+[[model]]
+id = "gemini-4-helium"
+provider = "google"
+kind = "text"
+use_for = "Fast general multimodal work"
+input = 1.5
+output = 7.5
+
+[[model]]
+id = "gemini-3.8-flash"
+provider = "google"
+kind = "text"
+use_for = "Previous Flash generation, multimodal input"
+input = 1.5
+output = 7.5
+price_note = "Half price until 2026-12-31"
+
+[[model]]
+id = "gemini-3.5-flash-lite"
+provider = "google"
+kind = "text"
+use_for = "High-volume simple tasks"
+input = 0.3
+output = 2.5
+
+[[model]]
+id = "gemini-decision-2"
+provider = "google"
+kind = "decision"
+use_for = "Classification with probabilities on text, image, audio, video, PDF"
+input = 0.1
+output = 0.0
+
+[[model]]
+id = "gemini-nano-banana-3"
+provider = "google"
+kind = "image"
+use_for = "Nano Banana 3: generation, editing, text in images, up to 8K"
+input = 1.5
+price_note = "Image output $30 per 1M tokens: $0.034 (1K), $0.05 (2K), $0.113 (4K)"
+
+[[model]]
+id = "gemini-omni-1.2-flash"
+provider = "google"
+kind = "video"
+use_for = "Video generation and editing with audio"
+input = 1.5
+price_note = "$0.07 per second at 720p"
+
+[[model]]
+id = "lyria-4"
+provider = "google"
+kind = "music"
+use_for = "Songs with vocals or instrumentals"
+price_note = "$0.10 per song"
+
+[[model]]
+id = "gemini-4-live"
+provider = "google"
+kind = "voice"
+use_for = "Voice agents with tool calls"
+price_note = "Audio $3 in / $12 out per 1M tokens, about $0.005 / $0.018 per minute"
+
+[[model]]
+id = "gemini-transcribe-1"
+provider = "google"
+kind = "speech-to-text"
+use_for = "File transcription"
+input = 1.25
+output = 7.5
+
+[[model]]
+id = "gemini-3.8-flash-tts"
+provider = "google"
+kind = "text-to-speech"
+use_for = "Expressive speech steered by prompt"
+input = 1.0
+output = 18.0
+price_note = "Half price until 2026-12-31"
+
+[[model]]
+id = "gemini-embedding-2"
+provider = "google"
+kind = "embedding"
+use_for = "Multimodal embeddings"
+input = 0.2
+price_note = "Text rate; other modalities cost more"
+
+[[model]]
+id = "mistral-large-latest"
+provider = "mistral"
+kind = "text"
+use_for = "Default Mistral: agents and general work (Mistral Large 4)"
+input = 0.7
+output = 2.1
+
+[[model]]
+id = "mistral-5-flash"
+provider = "mistral"
+kind = "text"
+use_for = "Agentic work and coding, open weights, public preview"
+input = 0.21
+cached = 0.025
+output = 0.6
+
+[[model]]
+id = "mistral-5-nano"
+provider = "mistral"
+kind = "text"
+use_for = "High-volume simple tasks, open weights, public preview"
+input = 0.105
+output = 0.3
+
+[[model]]
+id = "mistral-ocr-latest"
+provider = "mistral"
+kind = "ocr"
+use_for = "Documents to Markdown, tables and typed fields (OCR 4.1)"
+price_note = "$4 per 1,000 pages"
+
+[[model]]
+id = "voxtral-mini-latest"
+provider = "mistral"
+kind = "speech-to-text"
+use_for = "File transcription with speaker labels"
+price_note = "$0.0035 per minute for Transcribe 3; the alias may still serve Transcribe 2"
+
+[[model]]
+id = "voxtral-mini-transcribe-realtime-3"
+provider = "mistral"
+kind = "speech-to-text"
+use_for = "Live transcription for agents"
+price_note = "$0.008 per minute"
+
+[[model]]
+id = "voxtral-mini-tts-3"
+provider = "mistral"
+kind = "text-to-speech"
+use_for = "Speech and voice cloning"
+price_note = "$13 per 1M characters"
+
+[[model]]
+id = "mistral-embed"
+provider = "mistral"
+kind = "embedding"
+use_for = "Semantic search"
+input = 0.1
+
+[[model]]
+id = "mistral-moderation-2603"
+provider = "mistral"
+kind = "moderation"
+use_for = "Harm categories, PII and jailbreak detection"
+input = 0.0
+price_note = "Free"
+
+[[model]]
+id = "grok-4.7"
+provider = "xai"
+kind = "text"
+use_for = "Default Grok: agents, live web and X search"
+input = 2.0
+cached = 0.5
+output = 6.0
+price_note = "Double rates from 200K prompt tokens"
+
+[[model]]
+id = "grok-imagine-image-2.0"
+provider = "xai"
+kind = "image"
+use_for = "Image generation and editing"
+price_note = "From $0.04 per image"
+
+[[model]]
+id = "grok-imagine-video-1.5"
+provider = "xai"
+kind = "video"
+use_for = "Video from text or image, with audio"
+price_note = "$0.08 (480p) to $0.25 (1080p) per second"
+
+[[model]]
+id = "grok-voice-latest"
+provider = "xai"
+kind = "voice"
+use_for = "Voice agents over an OpenAI-style WebSocket"
+price_note = "$0.05 to $0.08 per minute, sources differ"
+
+[[model]]
+id = "jev-latest"
+provider = "typesafe"
+kind = "decision"
+use_for = "Fast typed decisions with probabilities"
+input = 0.042
+output = 0.0
+price_note = "Half price until 2026-12-31; pin a version such as jev-1.16.0 in production"

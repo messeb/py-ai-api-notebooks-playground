@@ -1,0 +1,20 @@
+{"text": "My flight to Lisbon was cancelled yesterday. I want my 289 euros back.", "label": "refund"}
+{"text": "You charged my card twice for booking XK47PL. Please return one payment.", "label": "refund"}
+{"text": "The voucher is not acceptable. I am entitled to a cash repayment for the cancellation.", "label": "refund"}
+{"text": "I cancelled within 24 hours, so when does the money arrive on my account?", "label": "refund"}
+{"text": "My suitcase did not arrive in Cologne. The belt stopped and it was not there.", "label": "baggage"}
+{"text": "The wheel of my trolley is broken after the flight. Where do I report the damage?", "label": "baggage"}
+{"text": "How many kilos may I check in on the Smart fare?", "label": "baggage"}
+{"text": "I left my jacket in the overhead bin on XA123, can someone look for it?", "label": "baggage"}
+{"text": "Can I move my flight from Friday to Sunday?", "label": "rebooking"}
+{"text": "We missed our connection because the first leg was late. Put us on the next plane please.", "label": "rebooking"}
+{"text": "My daughter is ill. Is it possible to fly two weeks later with the same ticket?", "label": "rebooking"}
+{"text": "Your app offers me a 6 am replacement flight. I need one in the afternoon.", "label": "rebooking"}
+{"text": "The check-in page shows error 500 every time I select a seat.", "label": "technical"}
+{"text": "I do not receive the password reset email, spam folder checked.", "label": "technical"}
+{"text": "Boarding pass QR code stays blank in the iOS app.", "label": "technical"}
+{"text": "Payment page freezes after I enter the 3-D Secure code. Nothing was booked.", "label": "technical"}
+{"text": "Your crew on the Vienna flight was wonderful, please tell them thank you!", "label": "other"}
+{"text": "Do you sponsor local sports clubs?", "label": "other"}
+{"text": "I would like to apply for an internship in your communications team.", "label": "other"}
+{"text": "Is the magazine from the seat pocket available online?", "label": "other"}
