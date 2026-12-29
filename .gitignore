@@ -1,5 +1,7 @@
 # secrets
 .env
+.env.*
+!.env.example
 
 # python
 .venv/
@@ -7,6 +9,8 @@ __pycache__/
 *.py[cod]
 .pytest_cache/
 .ruff_cache/
+*.egg-info/
+build/
 dist/
 
 # jupyter
@@ -18,4 +22,6 @@ outputs/
 # editors / OS
 .idea/
 .vscode/
+*.swp
 .DS_Store
+Thumbs.db

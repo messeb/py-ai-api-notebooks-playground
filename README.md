@@ -1,5 +1,8 @@
 # AI API notebooks playground
 
+[![CI](https://github.com/messeb/py-ai-api-notebooks-playground/actions/workflows/ci.yml/badge.svg)](https://github.com/messeb/py-ai-api-notebooks-playground/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
+
 Runnable Python notebooks for the cloud models of **Anthropic, OpenAI, Google, Mistral and xAI**: which model to use for
 what, how to call it with the provider's own Python library, and what it costs. Jev by TypeSafe is included for
 classification.
@@ -69,6 +72,8 @@ tests/              checks that need no API key
 - [Best practices](./docs/best-practices.md): a checklist for production use
 - [Models and sources](./docs/models.md): where the prices come from, what was verified, which models shut down
 - [Contributing](./CONTRIBUTING.md): how to add a notebook or update a model
+- [Changelog](./CHANGELOG.md): what changed
+- [Support](./SUPPORT.md) and [security policy](./SECURITY.md): where to ask and how to report a vulnerability
 
 ## What is tested
 
@@ -79,3 +84,7 @@ CI needs no keys and never reaches a provider. For every notebook it
 - runs it with dummy keys and a dead proxy, so the libraries build and validate each request but cannot send it.
 
 Request shapes are therefore checked, model answers are not. See [what was verified](./docs/models.md#what-was-verified).
+
+## License
+
+[MIT](./LICENSE)

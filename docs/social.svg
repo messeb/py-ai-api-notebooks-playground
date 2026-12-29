@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2560" height="1280" viewBox="0 0 2560 1280" font-family="'DejaVu Sans', Verdana, sans-serif">
+  <!-- Canvas 2560x1280. All content stays inside x 130-2490, y 200-1090. -->
+  <rect width="2560" height="1280" fill="#161B22"/>
+  <rect width="30" height="1280" fill="#E2001A"/>
+
+  <!-- Text column: x 160-1400 -->
+  <g font-size="112" font-weight="700">
+    <text x="160" y="406" fill="#FFFFFF">AI API notebooks</text>
+    <text x="160" y="540" fill="#E2001A">playground</text>
+  </g>
+  <g font-size="44">
+    <text x="160" y="690" fill="#C9D1D9">Runnable Python notebooks for Anthropic,</text>
+    <text x="160" y="752" fill="#C9D1D9">OpenAI, Google, Mistral and xAI</text>
+    <text x="160" y="836" fill="#9AA4B2">Use cases · model choice · costs</text>
+  </g>
+  <text x="160" y="971" font-size="36" fill="#9AA4B2">github.com/messeb/py-ai-api-notebooks-playground</text>
+
+  <!-- Illustration: a notebook whose cells call five providers -->
+  <g transform="translate(1550 205)" stroke="#C9D1D9" stroke-width="5">
+    <rect x="10" y="10" width="560" height="850" rx="28" fill="#2A3038"/>
+    <g fill="#161B22">
+      <rect x="60" y="70" width="460" height="200" rx="14"/>
+      <rect x="60" y="335" width="460" height="200" rx="14" stroke="#E2001A"/>
+      <rect x="60" y="600" width="460" height="200" rx="14"/>
+    </g>
+    <g stroke-width="14" stroke-linecap="round">
+      <path d="M150 125h210M150 170h300M150 215h150"/>
+      <path d="M150 390h270M150 435h180M150 480h250"/>
+      <path d="M150 655h180M150 700h290M150 745h220"/>
+    </g>
+    <g fill="#E2001A" stroke="none">
+      <path d="M88 148l34 22-34 22zM88 413l34 22-34 22zM88 678l34 22-34 22z"/>
+    </g>
+    <path d="M520 435C640 435 620 95 725 95M520 435C640 435 620 265 725 265M520 435H725M520 435C640 435 620 605 725 605M520 435C640 435 620 775 725 775" fill="none"/>
+    <g fill="#2A3038">
+      <circle cx="775" cy="95" r="50"/>
+      <circle cx="775" cy="265" r="50"/>
+      <circle cx="775" cy="435" r="50" fill="#E2001A"/>
+      <circle cx="775" cy="605" r="50"/>
+      <circle cx="775" cy="775" r="50"/>
+    </g>
+  </g>
+</svg>

@@ -1,5 +1,8 @@
 # Contributing
 
+By taking part you agree to the [Code of Conduct](./CODE_OF_CONDUCT.md). Report vulnerabilities as described in
+[SECURITY.md](./SECURITY.md), not in an issue.
+
 ## Set up
 
 ```bash
@@ -41,3 +44,10 @@ uv lock --upgrade && uv sync && uv run ty check
 ```
 
 `ty` reports calls that no longer match the new library version.
+
+## Open a pull request
+
+1. For a new notebook or provider, open an issue first.
+2. Create a branch from `main` and keep the change to one topic.
+3. Add an entry under `[Unreleased]` in `CHANGELOG.md` if a user notices the change.
+4. Open the pull request against `main`. CI must pass.

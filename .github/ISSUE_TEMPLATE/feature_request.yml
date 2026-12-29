@@ -1,0 +1,22 @@
+name: Feature Request or Question
+description: Suggest a notebook, provider or improvement, or ask a question
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Question
+      description: What do you want to do or understand?
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed Solution
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered

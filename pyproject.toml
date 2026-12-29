@@ -4,6 +4,9 @@ version = "0.1.0"
 description = "Runnable notebooks for the cloud AI APIs of Anthropic, OpenAI, Google, Mistral and xAI"
 readme = "README.md"
 requires-python = ">=3.12"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Sebastian Messingfeld" }]
 dependencies = [
     "anthropic>=2.25",
     "google-genai>=3.12",
@@ -19,6 +22,11 @@ dependencies = [
     "python-dotenv>=1.2",
     "ipywidgets>=8.1.9",
 ]
+
+[project.urls]
+Repository = "https://github.com/messeb/py-ai-api-notebooks-playground"
+Issues = "https://github.com/messeb/py-ai-api-notebooks-playground/issues"
+Changelog = "https://github.com/messeb/py-ai-api-notebooks-playground/blob/main/CHANGELOG.md"
 
 [dependency-groups]
 dev = [

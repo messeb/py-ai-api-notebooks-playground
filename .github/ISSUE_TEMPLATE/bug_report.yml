@@ -1,0 +1,47 @@
+name: Bug Report
+description: A notebook fails, or a model, price or explanation is wrong
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Remove API keys and private data from everything you paste.
+
+  - type: input
+    id: location
+    attributes:
+      label: Notebook or File
+      placeholder: notebooks/use_cases/06_speech.ipynb
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What happened, and what did you expect? For a wrong price or model, link the provider's page.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Set OPENAI_API_KEY
+        2. Run cell ...
+
+  - type: textarea
+    id: error
+    attributes:
+      label: Error Message
+      render: text
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      value: |
+        - OS:
+        - Python version (`uv run python --version`):
+        - Commit (`git rev-parse --short HEAD`):
